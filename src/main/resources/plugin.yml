@@ -1,0 +1,17 @@
+name: BiomeGems
+version: 1.0.0
+main: fr.biomegems.BiomeGemsPlugin
+api-version: '26.2'
+description: Gemmes a pouvoirs lies aux biomes Minecraft (style Bliss SMP)
+commands:
+  gem:
+    description: Commandes des gemmes de biome
+    usage: /gem <1|2|list|give|energy|start|item>
+    aliases: [biomegem]
+permissions:
+  biomegems.admin:
+    description: Donner des gemmes
+    default: op
+  biomegems.start:
+    description: Utiliser /gem start (obtenir sa gemme)
+    default: true

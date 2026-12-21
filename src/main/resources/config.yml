@@ -1,0 +1,4 @@
+# Donne une gemme aleatoire aux nouveaux joueurs (sinon : /biomegem start)
+give-on-first-join: false
+# Energie de depart de la gemme obtenue (0 a 5)
+start-energy: 3
